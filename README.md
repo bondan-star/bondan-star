@@ -20,7 +20,7 @@
 
 ###
 
-<p data-importer="text" align="left">🔭 Currently working on Machine Learning & Deep Learning Projects<br>📚 Continuous learner in Data Mining, Algorithm Optimization, and Statistics<br>🎯 Goal: Building end-to-end data-driven systems and scalable ML models</p>
+<p data-importer="text" align="left">🔭 Currently study on Machine Learning, Deep Learning Projects & quant trade<br>📚 Continuous learner in Data Mining, Algorithm Optimization, and Statistics<br>🎯 Goal: Building end-to-end data-driven systems and scalable ML models</p>
 
 ###
 
