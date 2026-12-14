@@ -8,7 +8,7 @@
 
 ###
 
-<p data-importer="text" align="left">I'am a Data Science from Indonesia</p>
+<p data-importer="text" align="left">Information Systems Student</p>
 
 ###
 
